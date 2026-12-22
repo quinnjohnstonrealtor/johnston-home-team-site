@@ -135,6 +135,12 @@
   .agent .role { margin: 0 18px; font-size: .85rem; color: var(--sc-accent); font-weight: 500; }
   .agent .fact { margin: 8px 18px 20px; font-size: .9rem; color: var(--sc-ink-soft); }
 
+
+/* Brokerage name at equal size to the team name (Ohio team advertising rule) */
+.mark { display: flex; align-items: baseline; gap: .55em; white-space: nowrap; }
+.mark .brk { border-left: 1px solid var(--tan); padding-left: .55em; }
+@media (max-width: 860px) { .mark { flex-direction: column; gap: 0; font-size: 1.05rem !important; line-height: 1.15; } .mark .brk { border: 0; padding: 0; } }
+
   /* 8 · close */
   .close .sc-stage { display: grid; place-items: center; text-align: center; padding-inline: var(--sc-gutter); background: var(--sc-surface); }
   .close .inner { max-width: 44rem; }
@@ -166,7 +172,7 @@
 <body>
 
 <header class="bar">
-  <a class="mark" href="#top">The Johnston Home Team</a>
+  <a class="mark" href="#top"><span>The Johnston Home Team</span><span class="brk">LoFaso Real Estate Services</span></a>
   <a class="call" href="#call">330-461-6805</a>
 </header>
 

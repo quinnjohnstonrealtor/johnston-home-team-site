@@ -68,3 +68,8 @@ p { margin: 0 0 1rem; color: var(--ink-soft); }
 }
 .home { text-align: center; }
 .home p { max-width: 40rem; margin-inline: auto; }
+
+/* Brokerage name at equal size to the team name (Ohio team advertising rule) */
+.mark { display: flex; align-items: baseline; gap: .55em; white-space: nowrap; }
+.mark .brk { border-left: 1px solid var(--tan); padding-left: .55em; }
+@media (max-width: 820px) { .mark { flex-direction: column; gap: 0; font-size: 1.05rem !important; line-height: 1.15; } .mark .brk { border: 0; padding: 0; } }

@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><!-- PREVIEW: remove at launch -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Johnston Home Team at LoFaso Real Estate Services | Northeast Ohio Homes</title>
+<meta name="description" content="Quinn Johnston and The Johnston Home Team at LoFaso Real Estate Services help Northeast Ohio families buy and sell homes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Meow+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scrollcraft.css">
+<style>
+  :root {
+    --sc-canvas: #F5EFE3; --sc-surface: #EDE4D3;
+    --sc-ink: #1F2A44; --sc-ink-soft: #46506A;
+    --sc-accent: #8B1E2D; --sc-accent-ink: #F5EFE3;
+    --sc-font-display: "Cormorant Garamond", Georgia, serif;
+    --sc-font-text: "Jost", system-ui, sans-serif;
+    --sc-shadow-color: 30 30% 30%;
+    --tan: #C9B49A; --navy: #1F2A44; --cream: #F5EFE3;
+  }
+  .sc-display { font-weight: 500; letter-spacing: -0.01em; line-height: 1.04; }
+  .sc-display em { font-style: italic; color: var(--sc-accent); }
+  .sc-body { color: var(--sc-ink-soft); }
+
+  /* bar */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 60; display: flex; justify-content: space-between; align-items: center;
+         height: 68px; padding-inline: var(--sc-gutter); background: color-mix(in oklab, var(--cream) 88%, transparent);
+         backdrop-filter: blur(8px); border-bottom: 1px solid color-mix(in oklab, var(--tan) 60%, transparent); }
+  .mark { font-family: var(--sc-font-display); font-size: 1.55rem; font-weight: 600; text-decoration: none; }
+  .bar a.call { font-weight: 500; text-decoration: none; }
+
+  .btn { display: inline-block; background: var(--sc-accent); color: var(--cream); text-decoration: none; font-weight: 500;
+         letter-spacing: .03em; padding: 15px 30px; border-radius: 999px; white-space: nowrap; }
+  .btn--ghost { background: transparent; color: var(--navy); box-shadow: inset 0 0 0 1.5px var(--navy); }
+
+  /* 1 · porch: layered photo hero */
+  .porch .sc-stage { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: var(--sc-7); padding: 96px var(--sc-gutter) 40px; }
+  .porch h1 { font-size: clamp(2.8rem, 1.8rem + 4.4vw, 5.6rem); max-width: 12ch; }
+  .team-line { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sc-ink-soft); margin: 0 0 1.4rem; }
+  .porch .sc-body { margin: 1.4rem 0 2rem; font-size: 1.15rem; max-width: 36ch; }
+  .porch-art { position: relative; height: min(74svh, 640px); }
+  .porch-art .frame { position: absolute; inset: 0 8% 0 0; border-radius: 999px 999px 0 0; overflow: hidden; box-shadow: var(--sc-e3); }
+  .porch-art .frame img { width: 100%; height: 115%; max-width: none; object-fit: cover; object-position: 32% 30%; }
+  .porch-art .ring { position: absolute; inset: -14px calc(8% - 14px) -14px -14px; border: 1px solid var(--tan); border-radius: 999px 999px 0 0; }
+  .porch-art .note { position: absolute; left: -6%; bottom: 10%; background: var(--cream); padding: 16px 22px; border-radius: 14px; box-shadow: var(--sc-e2); font-size: .95rem; }
+  .porch-art .note b { font-family: var(--sc-font-display); font-size: 1.9rem; display: block; line-height: 1; }
+
+  /* 2 · proof */
+  .proof { padding-block: 72px; border-block: 1px solid var(--tan); }
+  .proof .sc-wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sc-6); }
+  .stat b { font-family: var(--sc-font-display); font-weight: 600; font-size: clamp(2.6rem, 2rem + 2vw, 3.6rem); line-height: 1; display: block; }
+  .stat span { color: var(--sc-ink-soft); }
+
+  /* 3 · who: rail */
+  .who { padding-block: clamp(4.5rem, 9vw, 7rem); }
+  .who-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 28px; margin-top: 2.4rem; align-items: stretch; }
+  .who-grid figure { margin: 0; border-radius: 18px; overflow: hidden; min-height: 24rem; }
+  .who-grid figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+  .who-cards { display: grid; gap: 16px; }
+  .room { background: var(--sc-surface); border-radius: 18px; padding: 26px 30px; }
+  .room h3 { font-family: var(--sc-font-display); font-weight: 600; font-size: 1.9rem; margin: 0 0 .4rem; }
+  .room p { margin: 0; color: var(--sc-ink-soft); }
+  .who .end { font-family: var(--sc-font-display); font-size: 1.9rem; line-height: 1.2; margin: 2.4rem 0 0; text-align: center; }
+
+  /* 4 · plan */
+  .plan { padding-block: clamp(4.5rem, 9vw, 7rem); border-top: 1px solid var(--tan); }
+  .plan .sc-wrap { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: var(--sc-8); }
+  .plan h2 { max-width: 13ch; }
+  .steps { display: grid; gap: 28px; }
+  .step { display: grid; grid-template-columns: 4rem 1fr; gap: 12px; align-items: start; }
+  .step .n { font-family: var(--sc-font-display); font-size: 4rem; color: var(--tan); line-height: .9; }
+  .step h3 { font-size: 1.5rem; font-weight: 500; margin: 0 0 .4rem; }
+  .step p { margin: 0; color: var(--sc-ink-soft); max-width: 36ch; font-size: 1.1rem; }
+
+  /* 5 · reviews */
+  .reviews { background: var(--navy); color: var(--cream); padding-block: clamp(5rem, 10vw, 9rem); }
+  .reviews .sc-display { color: var(--cream); }
+  .quotes { margin-top: 3.5rem; display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; }
+  .quote { border: 1px solid color-mix(in oklab, var(--tan) 50%, transparent); border-radius: 18px; padding: 36px; margin: 0; }
+  .quote p { font-family: var(--sc-font-display); font-size: 1.6rem; line-height: 1.3; margin: 0; }
+  .quote.big { grid-row: span 2; background: color-mix(in oklab, var(--cream) 6%, transparent); }
+  .quote.big p { font-size: 2.2rem; }
+  .quote cite { display: block; margin-top: 20px; font-style: normal; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tan); }
+  .reviews a { color: var(--cream); display: inline-block; margin-top: 2.5rem; }
+
+  /* 6 · the door (signature) */
+  .door .sc-stage { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; padding-top: 76px; background: var(--sc-surface); }
+  .doorway { --o: clamp(0, calc((var(--sc-p, 0) - .12) / .5), 1);
+             position: relative; height: min(64svh, 640px); aspect-ratio: 2 / 3; max-width: 82vw; perspective: 1600px;
+             border: 14px solid var(--navy); border-bottom-width: 0; border-radius: 6px 6px 0 0; box-shadow: var(--sc-e3); }
+  .inside { position: absolute; inset: 0; overflow: hidden; }
+  .inside img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transform: scale(calc(1.18 - .18 * var(--o))); }
+  .leaf { position: absolute; top: 0; bottom: 0; width: 50%; background: #2B3754; transform-style: preserve-3d; backface-visibility: hidden;
+          box-shadow: inset 0 0 0 1px rgba(255,255,255,.04); }
+  .leaf::before, .leaf::after { content: ""; position: absolute; left: 16%; right: 16%; border: 1.5px solid color-mix(in oklab, var(--tan) 70%, transparent); border-radius: 3px; }
+  .leaf::before { top: 7%; height: 38%; }
+  .leaf::after { bottom: 7%; height: 38%; }
+  .leaf--l { left: 0; transform-origin: 0 50%; transform: rotateY(calc(var(--o) * -108deg)); }
+  .leaf--r { right: 0; transform-origin: 100% 50%; transform: rotateY(calc(var(--o) * 108deg)); }
+  .knob { position: absolute; top: 52%; width: 12px; height: 12px; border-radius: 50%; background: var(--tan); }
+  .leaf--l .knob { right: 10px; } .leaf--r .knob { left: 10px; }
+  .door-sign { position: absolute; z-index: 5; top: 50%; left: 50%; translate: -50% -50%; text-align: center; color: var(--cream); pointer-events: none; }
+  .door-sign .script { font-family: "Meow Script", cursive; font-size: clamp(3.4rem, 8vw, 5.5rem); color: var(--cream); line-height: 1; }
+  .door-cap { text-align: center; padding-inline: var(--sc-gutter); }
+  .door-cap h2 { font-size: clamp(2rem, 1.4rem + 2vw, 3rem); }
+  @media (prefers-reduced-motion: reduce) { .doorway { --o: 1; } }
+
+  /* 7 · about + team */
+  .about { padding-block: clamp(4rem, 8vw, 7rem) clamp(5rem, 9vw, 8rem); }
+  .about .sc-wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--sc-9); align-items: center; }
+  .about .team-note { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--tan); }
+  .about .team-note h3 { font-family: var(--sc-font-display); font-weight: 600; font-size: 1.9rem; margin: 0; }
+  .about figure { margin: 0; border-radius: 18px; overflow: hidden; aspect-ratio: 3 / 2; }
+  .about figure img { width: 100%; height: 100%; object-fit: cover; }
+
+  .kicker { font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--sc-accent); margin: 0 0 .9rem; font-weight: 500; }
+  .btns-row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .intro { padding-block: clamp(4rem, 8vw, 6.5rem); border-block: 1px solid var(--tan); text-align: center; }
+  .intro .sc-wrap { max-width: 50rem; }
+  .intro .sc-body { margin-top: 1.4rem; font-size: 1.15rem; }
+  .intro-photo { margin: 3rem auto 0; max-width: 64rem; padding-inline: var(--sc-gutter); }
+  .intro-photo img { width: 100%; border-radius: 18px; box-shadow: var(--sc-e3); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--tan); }
+  .stats .stat b { font-size: clamp(2rem, 1.6rem + 1.4vw, 2.8rem); }
+  .stats .stat span { font-size: .9rem; }
+  .team { padding-block: clamp(4.5rem, 9vw, 7.5rem); background: var(--sc-surface); }
+  .cards { margin-top: 2.6rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 20px; }
+  .agent { background: var(--cream); border-radius: 18px; overflow: hidden; text-decoration: none; display: flex; flex-direction: column;
+           transition: transform .25s ease, box-shadow .25s ease; }
+  .agent:hover { transform: translateY(-4px); box-shadow: var(--sc-e2); }
+  .agent img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; }
+  .agent h3 { font-family: var(--sc-font-display); font-weight: 600; font-size: 1.5rem; margin: 16px 18px 4px; line-height: 1.1; }
+  .agent .role { margin: 0 18px; font-size: .85rem; color: var(--sc-accent); font-weight: 500; }
+  .agent .fact { margin: 8px 18px 20px; font-size: .9rem; color: var(--sc-ink-soft); }
+
+  /* 8 · close */
+  .close .sc-stage { display: grid; place-items: center; text-align: center; padding-inline: var(--sc-gutter); background: var(--sc-surface); }
+  .close .inner { max-width: 44rem; }
+  .close .sc-body { margin: 1.4rem auto 2.2rem; }
+  .close .btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .close .mail { margin-top: 1.6rem; color: var(--sc-ink-soft); }
+  .foot { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+          padding: 18px var(--sc-gutter) 26px; border-top: 1px solid var(--tan); font-size: .85rem; color: var(--sc-ink-soft); text-align: left; }
+
+  @media (max-width: 860px) {
+    .who-grid, .plan .sc-wrap { grid-template-columns: 1fr; }
+    .porch .sc-stage { grid-template-columns: 1fr; gap: var(--sc-6); padding-top: 88px; align-content: center; }
+    .porch-art { height: 30svh; }
+    .porch .sc-stage { align-content: start; padding-top: 92px; gap: 26px; }
+    .porch h1 { font-size: 2.5rem; }
+    .team-line { font-size: .66rem; margin-bottom: .8rem; }
+    .porch .sc-body { font-size: 1rem; }
+    .porch-art .note { left: auto; right: 4%; bottom: 6%; padding: 10px 14px; }
+    .porch-art .note b { font-size: 1.4rem; }
+    .porch-art .frame img { height: 100%; object-position: 34% 22%; transform: none !important; }
+    .porch .sc-body { margin: 1rem 0 1.4rem; }
+    .proof .sc-wrap { grid-template-columns: 1fr; }
+    .quotes, .about .sc-wrap { grid-template-columns: 1fr; }
+    .quote.big { grid-row: auto; } .quote.big p { font-size: 1.7rem; }
+    .about .sc-wrap { gap: var(--sc-7); }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="#top">The Johnston Home Team</a>
+  <a class="call" href="#call">330-461-6805</a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · Porch -->
+  <section class="porch" data-sc-act="pin" data-sc-span="1.5">
+    <div data-sc-stage>
+      <div data-sc-cue="0 0.85 0">
+        <p class="team-line"><span data-team>The Johnston Home Team</span> at LoFaso Real Estate Services</p>
+        <h1 class="sc-display">Homes that fit the life <em>you're living now.</em></h1>
+        <p class="sc-body">We're five local agents helping families buy and sell all over Northeast Ohio.<br>Honest advice and a clear plan from the first call.</p>
+        <div class="btns-row"><a class="btn" href="#team">Meet the team</a><a class="btn btn--ghost" href="#call">Call or text</a></div>
+      </div>
+      <div class="porch-art" aria-hidden="false">
+        <div class="ring" data-sc-parallax="-0.5"></div>
+        <div class="frame" data-sc-parallax="0.3"><img src="images/team.jpg" alt="The Johnston Home Team gathered around a kitchen island" data-sc-parallax="-0.8"></div>
+        <div class="note" data-sc-parallax="1.1"><b>5 agents</b>one team behind your move</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Who we are -->
+  <section class="intro">
+    <div class="sc-wrap" data-sc-in data-sc-stagger="70">
+      <p class="kicker">Who we are</p>
+      <h2 class="sc-display sc-display--lg">We're better together. <em>And so is your move.</em></h2>
+      <p class="sc-body">We share what we know, cover for each other and cheer each other on. That means an agent who's all in on your move, with a whole team in your corner.</p>
+      <p class="sc-body">Buying and selling at once? That's where we shine. We map out your money, your timing and every step before you make a move, and you're family from the first call to long after closing.</p>
+    </div>
+    <figure class="intro-photo" data-sc-reveal="up" data-sc-reveal-at="0.05 0.4"><img src="images/team-porch.jpg" alt="The five agents of The Johnston Home Team on a front porch"></figure>
+  </section>
+
+  <!-- 3 · Who we help -->
+  <section class="who">
+    <div class="sc-wrap">
+      <h2 class="sc-display sc-display--lg" data-sc-in>Who we help</h2>
+      <p class="sc-body" data-sc-in style="margin-top:1rem">Proudly serving families all over Northeast Ohio.</p>
+      <div class="who-grid">
+        <figure data-sc-in><img src="images/team-candid.jpg" alt="The Johnston Home Team laughing together in a kitchen"></figure>
+        <div class="who-cards" data-sc-in data-sc-stagger="90">
+          <article class="room"><h3>Buyers</h3><p>First home or forever home, you'll understand every step before you sign anything.</p></article>
+          <article class="room"><h3>Sellers</h3><p>A real, honest number for your home and a plan to sell it for the best price.</p></article>
+          <article class="room"><h3>Downsizers</h3><p>Less house, less upkeep, and a sale that sets up what comes next.</p></article>
+        </div>
+      </div>
+      <p class="end" data-sc-in>Wherever you're headed next, we'll get you there.</p>
+    </div>
+  </section>
+
+  <!-- 4 · Team lead -->
+  <section class="about" id="quinn">
+    <div class="sc-wrap">
+      <div data-sc-in data-sc-stagger="70">
+        <p class="kicker">Meet your team lead</p>
+        <h2 class="sc-display sc-display--lg">Hi, I'm Quinn.</h2>
+        <p class="sc-body">I'm a REALTOR®, team lead, wife and mom of three who understands how much your home shapes your everyday life. I help buyers and sellers throughout Medina County and Northeast Ohio navigate their next move with a clear plan, honest advice and a lot of heart.</p>
+        <p class="sc-body">My specialty is move-up buyers, families who have to sell one home to buy the next. Now I get to lead a team that gives every family that same care, whoever they work with.</p>
+        <div class="stats" data-sc-in data-sc-stagger="80">
+          <div class="stat"><b><span data-sc-count="0 50">50</span>+</b><span>five-star Google reviews</span></div>
+          <div class="stat"><b>5 yrs</b><span>Ohio REALTORS® President's Sales Club</span></div>
+          <div class="stat"><b>2018</b><span>helping NE Ohio families since</span></div>
+        </div>
+      </div>
+      <figure data-sc-reveal="up" data-sc-reveal-at="0.1 0.5"><img src="images/quinn-kitchen.jpg" alt="Quinn Johnston smiling at a kitchen island"></figure>
+    </div>
+  </section>
+
+  <!-- 5 · Move-up plan -->
+  <section class="plan">
+    <div class="sc-wrap">
+      <div data-sc-in>
+        <h2 class="sc-display sc-display--lg">Buying and selling at once? <em>That's our specialty.</em></h2>
+        <p class="sc-body" style="margin-top:1.2rem">A lot of families have to sell to buy. We figure out the order, the money and the timing before you ever fall in love with a house.</p>
+      </div>
+      <div class="steps" data-sc-in data-sc-stagger="110">
+        <div class="step"><div class="n">1</div><div><h3>See what your home is worth</h3><p>A real, honest number for your current home and what you'd walk away with.</p></div></div>
+        <div class="step"><div class="n">2</div><div><h3>Know your buying power</h3><p>We line up your equity and your lender so you know exactly what you can shop for.</p></div></div>
+        <div class="step"><div class="n">3</div><div><h3>Plan the timeline</h3><p>Buy first, sell first or both together. We pick the path that keeps your family settled.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Meet the team -->
+  <section class="team" id="team">
+    <div class="sc-wrap">
+      <p class="kicker" data-sc-in>Meet the team</p>
+      <h2 class="sc-display sc-display--lg" data-sc-in>Find <em>your</em> agent</h2>
+      <p class="sc-body" data-sc-in style="max-width:40rem;margin-top:1rem">Every one of us is local, easy to reach and happy to answer the "silly" questions. Tap a name to get to know us.</p>
+      <div class="cards" data-sc-in data-sc-stagger="70">
+        <a class="agent" href="quinn.html"><img src="images/quinn-doorway.jpg" alt="Quinn Johnston"><h3>Quinn Johnston</h3><p class="role">Team lead · Move-up buyers</p><p class="fact">Wife and mom of three</p></a>
+        <a class="agent" href="margaret.html"><img src="images/agents/margaret.jpg" alt="Margaret McLaughlin"><h3>Margaret McLaughlin</h3><p class="role">First-time buyers · Relocating families</p><p class="fact">30 years coaching soccer</p></a>
+        <a class="agent" href="mary.html"><img src="images/agents/mary.jpg" alt="Mary J Martin"><h3>Mary J Martin</h3><p class="role">First-time buyers · Downsizers</p><p class="fact">Find her at Cool Beans or The Grind</p></a>
+        <a class="agent" href="augusta.html"><img src="images/agents/augusta.jpg" alt="Augusta Chauhan"><h3>Augusta "Gus" Chauhan</h3><p class="role">Families with special needs · First-time buyers</p><p class="fact">Former mortgage lender</p></a>
+        <a class="agent" href="erin.html"><img src="images/agents/erin.jpg" alt="Erin Brod"><h3>Erin Brod</h3><p class="role">First-time buyers</p><p class="fact">Also teaches dance</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · Reviews -->
+  <section class="reviews">
+    <div class="sc-wrap">
+      <h2 class="sc-display sc-display--lg" data-sc-in>What families say after the move</h2>
+      <div class="quotes" data-sc-in data-sc-stagger="90">
+        <blockquote class="quote big"><p>“We had Quinn help us find our new home and sell our old home! We had a wonderful experience.”</p><cite>Google review</cite></blockquote>
+        <blockquote class="quote"><p>“We cannot say enough good things about Quinn.”</p><cite>Google review</cite></blockquote>
+        <blockquote class="quote"><p>“An absolute pleasure to work with through the journey of finding our first home.”</p><cite>Google review</cite></blockquote>
+      </div>
+      <a href="https://share.google/sarp0bJnE5pKlqHEV">Read all 50+ reviews on Google</a>
+    </div>
+  </section>
+
+  <!-- 6 · The door (signature) -->
+  <section class="door" data-sc-act="pin" data-sc-span="3.4">
+    <div data-sc-stage>
+      <div class="doorway">
+        <div class="inside"><img src="images/team-doorway.jpg" alt="Quinn Johnston and her team welcoming you at an open front door"></div>
+        <div class="leaf leaf--l"><span class="knob"></span></div>
+        <div class="leaf leaf--r"><span class="knob"></span></div>
+        <div class="door-sign" data-sc-cue="0 0.2 0"><span class="script">welcome home</span></div>
+      </div>
+      <div class="door-cap" data-sc-cue="0.55 1 0.15 0">
+        <h2 class="sc-display">Come on in. <em>We're so happy you're here.</em></h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · Close -->
+  <section class="close" id="call" data-sc-act="pin" data-sc-span="1.3">
+    <div data-sc-stage>
+      <div class="inner">
+        <h2 class="sc-display sc-display--lg" data-sc-cue="0 1 0 0">Let's map out your move</h2>
+        <p class="sc-body" data-sc-cue="0 1 0 0">A no-pressure conversation about your home, your timing and what's possible. Call or text, whatever's easier.</p>
+        <div class="btns" data-sc-cue="0 1 0 0">
+          <a class="btn" href="tel:+13304616805">Call 330-461-6805</a>
+          <a class="btn btn--ghost" href="sms:+13304616805">Send a text</a>
+        </div>
+        <p class="mail" data-sc-cue="0 1 0 0">Email <a href="mailto:quinnjohnston.realtor@gmail.com">quinnjohnston.realtor@gmail.com</a></p>
+      </div>
+      <footer class="foot"><span><strong>LoFaso Real Estate Services</strong>, 4118 Center Road, Brunswick, OH 44212. Office 440-342-2945</span><span>Equal Housing Opportunity</span></footer>
+    </div>
+  </section>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+</body>
+</html>
